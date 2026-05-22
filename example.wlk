@@ -4,6 +4,6 @@ object pepita {
   method energy() = energy
 
   method fly(minutes) {
-    energy = energy - minutes * 33
+    energy = energy - minutes * 335
   }
 }
